@@ -1,0 +1,118 @@
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-main {
+  flex-grow: 1;
+}
+
+/* Footer Section Styling */
+.main-footer {
+  background: hsl(var(--card));
+  border-top: 1px solid var(--border);
+  padding: 48px 24px 24px 24px;
+  margin-top: 64px;
+}
+
+.footer-top {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-logo {
+  background: hsl(var(--primary));
+  color: white;
+  padding: 6px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+}
+
+.footer-brand h3 {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: hsl(var(--foreground));
+}
+
+.footer-tagline {
+  font-size: 0.9rem;
+  color: hsl(var(--muted-foreground));
+  max-width: 320px;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.footer-socials a {
+  color: hsl(var(--muted-foreground));
+  transition: color 0.2s ease, transform 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-socials a:hover {
+  color: hsl(var(--primary));
+  transform: translateY(-2px);
+}
+
+.footer-hr {
+  max-width: 1200px;
+  margin: 32px auto 24px auto;
+  border: 0;
+  border-top: 1px solid hsl(var(--border));
+}
+
+.footer-bottom {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8rem;
+  color: hsl(var(--muted-foreground));
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: hsl(var(--muted-foreground));
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: hsl(var(--primary));
+}
+
+@media (max-width: 600px) {
+  .footer-bottom {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+  .footer-links {
+    justify-content: center;
+  }
+}
